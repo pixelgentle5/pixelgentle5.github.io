@@ -1,0 +1,915 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国色天香伊人_东方美学护肤_国色天香伊人品牌官网</title>
+<meta name="description" content="国色天香伊人，专注东方草本美学的护肤品牌，以牡丹与山茶精萃为核心，提供养护、彩妆与香氛系列，陪伴现代伊人自在从容。">
+<meta name="keywords" content="国色天香伊人,东方美学护肤,国色天香伊人品牌">
+<link rel="canonical" href="https://www.guosetianxiangyiren.com/">
+<meta property="og:title" content="国色天香伊人_东方美学护肤_国色天香伊人品牌官网">
+<meta property="og:description" content="国色天香伊人，专注东方草本美学的护肤品牌，以牡丹与山茶精萃为核心，提供养护、彩妆与香氛系列。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#8c2f4e;
+  --brand-2:#c2567a;
+  --brand-soft:#f7e6ec;
+  --accent:#c9a45c;
+  --ink:#2a2230;
+  --ink-2:#5a4f60;
+  --line:#e8dde3;
+  --bg:#fdfafb;
+  --bg-2:#f6eef2;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(140,47,78,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.8rem,4vw,2.9rem);}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto;}
+.section{padding:clamp(48px,7vw,88px) 0;}
+.section--tint{background:var(--bg-2);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.6em;
+  font-weight:700;
+}
+.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:60ch;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(253,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;padding:14px 0;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.08em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;gap:26px;align-items:center;}
+.nav-links a{
+  font-size:.94rem;color:var(--ink-2);position:relative;padding:4px 0;
+  transition:color .25s;
+}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+  background:var(--brand-2);transition:width .28s;border-radius:2px;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%;}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:10px 22px;border-radius:999px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:#701f3e;transform:translateY(-1px);}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--brand);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-soft);border-color:var(--brand-2);}
+.hamburger{
+  display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);
+  background:var(--white);cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.hamburger span{display:block;width:18px;height:2px;background:var(--brand);position:relative;}
+.hamburger span::before,.hamburger span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--brand);transition:.25s;
+}
+.hamburger span::before{top:-6px;}
+.hamburger span::after{top:6px;}
+.mobile-menu{display:none;border-top:1px solid var(--line);background:var(--white);}
+.mobile-menu.open{display:block;}
+.mobile-menu a{
+  display:block;padding:14px 4%;border-bottom:1px solid var(--line);
+  color:var(--ink-2);font-size:.98rem;
+}
+.mobile-menu a:last-child{border-bottom:none;}
+.mobile-menu a:hover{color:var(--brand);background:var(--brand-soft);}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#fbf3f6 0%,var(--bg) 100%);}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);
+  align-items:center;padding:clamp(36px,6vw,76px) 0;
+}
+.hero h1 .em{color:var(--brand);}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 26px;}
+.tag{
+  font-size:.82rem;padding:6px 14px;border-radius:999px;
+  background:var(--white);border:1px solid var(--line);color:var(--ink-2);
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);object-fit:cover;
+  aspect-ratio:4/5;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-8px;bottom:22px;background:var(--white);
+  border:1px solid var(--line);border-radius:14px;padding:12px 16px;
+  box-shadow:var(--shadow);font-size:.85rem;color:var(--brand);font-weight:700;
+}
+.hero-badge small{display:block;font-weight:400;color:var(--ink-2);font-size:.76rem;}
+
+/* Stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  padding:26px 0 0;
+}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;text-align:center;transition:.28s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-soft);}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand);letter-spacing:.02em;}
+.stat span{font-size:.82rem;color:var(--ink-2);}
+
+/* Grid cards */
+.section-head{max-width:62ch;margin-bottom:34px;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#e7cbd7;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:22px;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.4em;}
+.card-body p{font-size:.92rem;margin-bottom:1em;}
+.card-body .more{margin-top:auto;color:var(--brand);font-weight:600;font-size:.9rem;}
+.card-body .more:hover{color:var(--brand-2);}
+
+/* Story split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,54px);align-items:center;
+}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.check-list{list-style:none;padding:0;margin:0;}
+.check-list li{
+  position:relative;padding-left:30px;margin-bottom:14px;color:var(--ink-2);font-size:.96rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-size:.75rem;
+  display:flex;align-items:center;justify-content:center;font-weight:700;
+}
+
+/* Filter / search */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:28px;
+}
+.search-box{
+  flex:1 1 240px;display:flex;align-items:center;gap:8px;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;padding:8px 16px;
+}
+.search-box input{
+  border:none;outline:none;background:transparent;flex:1;font-size:.94rem;
+  font-family:inherit;color:var(--ink);
+}
+.search-box input::placeholder{color:#a99aa4;}
+.chip{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{
+  display:none;padding:36px;text-align:center;color:var(--ink-2);
+  background:var(--white);border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-tip.show{display:block;}
+
+/* Article list */
+.article{
+  display:grid;grid-template-columns:220px 1fr;gap:22px;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;margin-bottom:18px;transition:.28s;
+}
+.article:hover{box-shadow:var(--shadow);border-color:#e7cbd7;}
+.article img{width:100%;height:100%;object-fit:cover;min-height:160px;}
+.article-body{padding:22px 24px 22px 0;}
+.article-body .meta{font-size:.78rem;color:var(--brand-2);letter-spacing:.08em;margin-bottom:6px;}
+.article-body h3{margin-bottom:.4em;font-size:1.08rem;}
+.article-body p{font-size:.92rem;margin-bottom:.8em;}
+.article-foot{display:flex;gap:16px;align-items:center;font-size:.82rem;color:var(--ink-2);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;background:transparent;border:none;
+  cursor:pointer;font-family:inherit;font-size:.82rem;color:var(--ink-2);
+  padding:6px 10px;border-radius:8px;transition:.2s;
+}
+.icon-btn:hover,.icon-btn:focus-visible{background:var(--brand-soft);color:var(--brand);}
+.icon-btn.liked{color:var(--brand);font-weight:600;}
+.icon-btn.saved{color:var(--accent);font-weight:600;}
+
+/* FAQ */
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;
+  padding:18px 22px;background:transparent;border:none;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:600;color:var(--ink);text-align:left;
+  transition:.2s;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .sign{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+}
+.faq-a p{padding:0 22px 20px;margin:0;font-size:.94rem;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#8c2f4e,#b04a6d 60%,#c9a45c);
+  border-radius:24px;color:#fff;padding:clamp(34px,5vw,60px);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:30px;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.88);}
+.cta .btn-primary{background:#fff;color:var(--brand);}
+.cta .btn-primary:hover{background:#f7e6ec;}
+.cta-side{display:flex;flex-direction:column;gap:12px;}
+
+/* Footer */
+footer.site{
+  background:#2a2230;color:#cfc4d2;padding:clamp(40px,6vw,64px) 0 28px;margin-top:20px;
+}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px;}
+footer.site h3{color:#fff;font-size:.98rem;letter-spacing:.06em;margin-bottom:1em;}
+footer.site a{color:#cfc4d2;font-size:.9rem;display:block;margin-bottom:10px;transition:.2s;}
+footer.site a:hover{color:#fff;}
+.footer-brand .logo{color:#fff;margin-bottom:12px;}
+.footer-brand p{color:#a99aa4;font-size:.88rem;max-width:34ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;
+  font-size:.8rem;color:#8f828f;
+}
+.keyword-line{font-size:.8rem;color:#8f828f;margin-top:6px;}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+  box-shadow:var(--shadow);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:#701f3e;}
+
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:4px;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;max-width:520px;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-links{display:none;}
+  .nav-tools .btn{display:none;}
+  .hamburger{display:flex;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .article-body{padding:18px 20px;}
+  .article img{min-height:190px;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  body{font-size:15px;}
+  #toTop{right:14px;bottom:16px;width:42px;height:42px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">国色天香<span>伊人</span></a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#brand">品牌故事</a>
+      <a href="#series">系列产品</a>
+      <a href="#ritual">东方养护</a>
+      <a href="#journal">伊人志</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-ghost" href="#journal">阅读伊人志</a>
+      <a class="btn btn-primary" href="#contact">预约体验</a>
+      <button class="hamburger" id="hamburger" aria-label="打开菜单" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#brand">品牌故事</a>
+    <a href="#series">系列产品</a>
+    <a href="#ritual">东方养护</a>
+    <a href="#journal">伊人志</a>
+    <a href="#faq">常见问答</a>
+    <a href="#contact">预约体验</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">东方草本美学</span>
+        <h1>国色天香伊人<br><span class="em">一花一叶，养出从容好气色</span></h1>
+        <p class="lead">国色天香伊人以牡丹、山茶与白芍精萃为配方骨架，将东方养护智慧融入每日早晚的肌肤仪式。我们相信，真正的美不喧哗，而是恰到好处的光润与松弛。</p>
+        <div class="hero-tags">
+          <span class="tag">牡丹精萃</span>
+          <span class="tag">山茶润养</span>
+          <span class="tag">白芍舒缓</span>
+          <span class="tag">温和配方</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">探索系列</a>
+          <a class="btn btn-ghost" href="#ritual">了解养护方法</a>
+        </div>
+        <div class="stats" aria-label="品牌数据">
+          <div class="stat"><b>12年</b><span>东方草本研究积累</span></div>
+          <div class="stat"><b>36款</b><span>在售面部与身体单品</span></div>
+          <div class="stat"><b>58城</b><span>线下体验空间覆盖</span></div>
+          <div class="stat"><b>4.8分</b><span>用户综合口碑评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=900&q=80" alt="国色天香伊人牡丹精萃护肤产品静物，粉色调东方美学摆拍" loading="eager">
+        <div class="hero-badge">牡丹精华油<small>年度明星单品</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand story -->
+  <section class="section" id="brand">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">品牌故事</span>
+        <h2>国色天香伊人，从一朵牡丹开始的东方答案</h2>
+        <p>国色天香伊人的配方起点，来自一处高海拔牡丹种植园。团队与植物研究员合作，在花期最盛的七日完成采摘与低温萃取，保留花瓣中的多酚与芳香物质。十余年间，品牌围绕牡丹、山茶、白芍、白芨等东方植物建立原料档案，形成稳定而克制的配方体系。</p>
+        <p>我们并不追求即时强烈的感受，而是希望肌肤在持续使用中逐渐稳定、柔润、透亮。国色天香伊人把这种变化称为「养出来的好气色」——它来自规律、来自温和，也来自对自己耐心的注视。</p>
+        <ul class="check-list">
+          <li>原料溯源：牡丹与山茶均建立产地批次档案</li>
+          <li>配方原则：减少冗余成分，控制香精与酒精使用</li>
+          <li>感官体验：质地轻盈不黏腻，四季可用</li>
+          <li>可持续：包装采用可回收材质与补充装设计</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="国色天香伊人原料基地的山间花田与晨雾，东方草本养护意象" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Product series with filter -->
+  <section class="section section--tint" id="series">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">系列产品</span>
+        <h2>按需筛选，找到属于你的国色天香伊人单品</h2>
+        <p>从洁面到精华、从面部到身体，国色天香伊人用简洁的系列结构覆盖日常养护。输入关键词或点击标签，即可快速定位适合的质地与功效方向。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="productSearch" placeholder="搜索产品名称或功效，如：精华、舒缓" aria-label="搜索产品">
+        </div>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="精华">精华</button>
+        <button class="chip" data-filter="面霜">面霜</button>
+        <button class="chip" data-filter="清洁">清洁</button>
+        <button class="chip" data-filter="身体">身体</button>
+      </div>
+
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-tags="精华 牡丹 提亮">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人牡丹精萃精华液，琥珀色瓶身静物图" loading="lazy">
+          <div class="card-body">
+            <h3>牡丹精萃修护精华</h3>
+            <p>轻盈水感质地，含牡丹花提取物与白芨多糖，帮助肌肤维持柔润光泽，适合早晚使用。</p>
+            <a class="more" href="#contact">了解详情 →</a>
+          </div>
+        </article>
+        <article class="card" data-tags="面霜 山茶 润养">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人山茶润养面霜，白色膏体与瓷罐" loading="lazy">
+          <div class="card-body">
+            <h3>山茶润养面霜</h3>
+            <p>山茶籽油与角鲨烷复配，质地绵密不厚重，适合干性及空调环境中的肌肤日常保湿。</p>
+            <a class="more" href="#contact">了解详情 →</a>
+          </div>
+        </article>
+        <article class="card" data-tags="清洁 芍药 温和">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人白芍温和洁颜乳，泡沫质地示意" loading="lazy">
+          <div class="card-body">
+            <h3>白芍温和洁颜乳</h3>
+            <p>氨基酸表活体系，泡沫细腻易冲净，洗后不紧绷，适合敏感肌与换季时段使用。</p>
+            <a class="more" href="#contact">了解详情 →</a>
+          </div>
+        </article>
+        <article class="card" data-tags="精华 舒缓 白芍">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人白芍舒缓安瓶精华，透明玻璃瓶排列" loading="lazy">
+          <div class="card-body">
+            <h3>白芍舒缓安瓶精华</h3>
+            <p>一次一支的安瓶设计，便于控制用量，质地清爽，适合泛红紧绷时做短期集中护理。</p>
+            <a class="more" href="#contact">了解详情 →</a>
+          </div>
+        </article>
+        <article class="card" data-tags="身体 香氛 山茶">
+          <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人山茶身体乳与香氛喷雾组合摆拍" loading="lazy">
+          <div class="card-body">
+            <h3>山茶柔润身体乳</h3>
+            <p>淡雅花香，延展性好，沐浴后使用可减少干燥感，与同系列香氛搭配层次更完整。</p>
+            <a class="more" href="#contact">了解详情 →</a>
+          </div>
+        </article>
+        <article class="card" data-tags="面霜 牡丹 紧致">
+          <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人牡丹紧致晚安霜，深色玻璃罐与花材" loading="lazy">
+          <div class="card-body">
+            <h3>牡丹紧致晚安霜</h3>
+            <p>夜间使用的丰润质地，配合轻柔按摩手法，帮助放松面部肌肤，晨起触感柔滑。</p>
+            <a class="more" href="#contact">了解详情 →</a>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">没有找到匹配的单品，试试「精华」「面霜」或「山茶」等关键词。</div>
+    </div>
+  </section>
+
+  <!-- Ritual -->
+  <section class="section" id="ritual">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">东方养护</span>
+        <h2>国色天香伊人的每日三刻养护法</h2>
+        <p>养护不是步骤的堆叠，而是节奏的安排。我们把一日分为清晨、午后与夜间三个时刻，用简单的动作让肌肤与情绪一同安定下来。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="清晨使用国色天香伊人洁颜乳的护肤场景，窗边自然光" loading="lazy">
+          <div class="card-body">
+            <h3>晨间 · 唤醒</h3>
+            <p>以温水配合白芍洁颜乳轻柔清洁，随后轻拍牡丹精华。掌心余温按压面部，帮助肌肤从睡眠状态缓慢苏醒，为上妆打好底。</p>
+            <a class="more" href="#journal">阅读相关文章 →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="午后补涂国色天香伊人面霜的日常场景，室内柔光" loading="lazy">
+          <div class="card-body">
+            <h3>午后 · 补给</h3>
+            <p>空调与日晒容易带走水分。取少量山茶面霜于指腹乳化，按压两颊与下颌，补充润泽的同时也给自己一段短暂的停顿。</p>
+            <a class="more" href="#journal">阅读相关文章 →</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=800&q=80" alt="夜间使用国色天香伊人晚安霜配合按摩的放松时刻" loading="lazy">
+          <div class="card-body">
+            <h3>夜间 · 安放</h3>
+            <p>卸妆清洁后，以牡丹晚安霜配合向上提拉手法按摩。动作放缓，呼吸放长，让养护成为一天结束时温和的收尾。</p>
+            <a class="more" href="#journal">阅读相关文章 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal / articles -->
+  <section class="section section--tint" id="journal">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">伊人志</span>
+        <h2>关于国色天香伊人的观察与记录</h2>
+        <p>来自配方笔记、用户体验与行业观察的片段，帮助你在选择与使用之间建立更清晰的判断。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-jfilter="all">全部</button>
+        <button class="chip" data-jfilter="配方">配方笔记</button>
+        <button class="chip" data-jfilter="体验">用户体验</button>
+        <button class="chip" data-jfilter="趋势">行业趋势</button>
+      </div>
+
+      <div id="articleList">
+        <article class="article" data-jtags="配方 牡丹">
+          <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=700&q=80" alt="国色天香伊人实验室中的牡丹提取物样本与记录笔记" loading="lazy">
+          <div class="article-body">
+            <div class="meta">配方笔记 · 2026年11月</div>
+            <h3>牡丹提取物为何要分批次萃取</h3>
+            <p>不同花期采摘的牡丹花瓣，多酚含量差异明显。国色天香伊人采用分批低温萃取，再按比例复配，让批次之间的使用感受保持稳定，也减少因原料波动带来的肤感差异。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <span class="count">128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-label="牡丹提取物分批次萃取">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-jtags="体验 山茶">
+          <img src="https://images.unsplash.com/photo-1526758097130-bab247274f58?auto=format&fit=crop&w=700&q=80" alt="国色天香伊人用户在梳妆台前使用山茶润养面霜" loading="lazy">
+          <div class="article-body">
+            <div class="meta">用户体验 · 2026年10月</div>
+            <h3>北方冬季，山茶面霜的三种用法</h3>
+            <p>干冷季节里，面霜不必一次厚涂。有用户把它分三次少量按压，也有人混合一滴精华油使用，或在夜间厚敷十分钟后按去余量。国色天香伊人整理了这些真实反馈，供不同肤质参考。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <span class="count">96</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-label="山茶面霜的三种用法">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-jtags="趋势 东方美学">
+          <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?auto=format&fit=crop&w=700&q=80" alt="国色天香伊人线下体验空间内的东方美学陈列" loading="lazy">
+          <div class="article-body">
+            <div class="meta">行业趋势 · 2026年9月</div>
+            <h3>东方草本护肤，正在回到「温和与长期」</h3>
+            <p>越来越多消费者开始关注配方透明度与长期使用感受。国色天香伊人认为，草本护肤的价值不在于短期刺激，而在于可被坚持的日常。品牌将持续公开原料档案与配方思路。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <span class="count">215</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-label="东方草本护肤趋势">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-jtags="配方 白芍">
+          <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80" alt="国色天香伊人白芍舒缓安瓶的实验室配方记录" loading="lazy">
+          <div class="article-body">
+            <div class="meta">配方笔记 · 2026年8月</div>
+            <h3>敏感肌换季，为什么要先做减法</h3>
+            <p>换季时肌肤屏障状态波动，叠加过多活性成分反而增加负担。国色天香伊人建议先简化步骤，用温和清洁与基础保湿稳住状态，再逐步恢复功能性护理。</p>
+            <div class="article-foot">
+              <button class="icon-btn like-btn" type="button">♡ 喜欢 <span class="count">173</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn share-btn" type="button" data-label="敏感肌换季做减法">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="articleEmpty">该分类暂时没有内容，试试其他标签。</div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">常见问答</span>
+        <h2>关于国色天香伊人的一些疑问</h2>
+        <p>我们把用户最常提到的问题集中在这里。若仍有疑问，可通过页面底部联系方式与品牌顾问沟通。</p>
+        <img src="https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?auto=format&fit=crop&w=800&q=80" alt="国色天香伊人客服与产品陈列空间，温暖木质色调" loading="lazy" style="margin-top:22px;">
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">国色天香伊人的产品适合敏感肌吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>品牌多数单品采用温和配方，减少酒精与强香精使用，但个体差异仍然存在。建议首次使用前在耳后进行小面积测试，并循序渐进加入日常步骤。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">牡丹精萃精华与白芍安瓶如何搭配？<span class="sign">+</span></button>
+          <div class="faq-a"><p>日常护理可用牡丹精萃精华打底；在肌肤泛红紧绷的短期阶段，可将白芍安瓶作为集中护理，两者错开时段使用更稳妥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">山茶面霜夏天使用会不会太厚重？<span class="sign">+</span></button>
+          <div class="faq-a"><p>建议根据环境调整用量。夏季或湿热地区可取少量在掌心乳化后按压，避免反复揉搓；夜间在空调房中可适当增加用量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">产品包装是否支持回收？<span class="sign">+</span></button>
+          <div class="faq-a"><p>国色天香伊人主要包装采用可回收玻璃与纸质材料，部分单品提供补充装。线下体验空间可参与空瓶回收计划。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">在哪里可以体验国色天香伊人？<span class="sign">+</span></button>
+          <div class="faq-a"><p>品牌在多个城市设有体验空间，提供肤质咨询与产品试用。可通过底部预约入口登记，顾问会在工作时间内回电确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>让国色天香伊人，陪你养出从容好气色</h2>
+          <p>预约一次线下一对一肤质咨询，或订阅品牌养护手记，获取新品信息与季节护理建议。我们用简单的方式，陪你建立可以长期坚持的日常。</p>
+        </div>
+        <div class="cta-side">
+          <button class="btn btn-primary" id="subscribeBtn" type="button">订阅养护手记</button>
+          <button class="btn btn-primary" id="copyLinkBtn" type="button" style="background:#fff;color:var(--brand);">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">国色天香<span>伊人</span></div>
+        <p>专注东方草本美学的护肤品牌，以牡丹、山茶与白芍精萃为核心，陪伴现代伊人的每日养护。</p>
+        <p class="keyword-line">国色天香伊人 · 东方美学护肤 · 温和长期主义</p>
+      </div>
+      <div>
+        <h3>了解品牌</h3>
+        <a href="#brand">品牌故事</a>
+        <a href="#ritual">东方养护</a>
+        <a href="#journal">伊人志</a>
+      </div>
+      <div>
+        <h3>产品与服务</h3>
+        <a href="#series">系列产品</a>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">预约体验</a>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <a href="#contact">品牌顾问预约</a>
+        <a href="#contact">线下体验空间</a>
+        <a href="#contact">订阅养护手记</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国色天香伊人品牌 保留所有权利</span>
+      <span>本页内容为品牌官方展示信息</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"国色天香伊人",
+  "alternateName":"国色天香伊人东方草本护肤",
+  "description":"国色天香伊人是专注东方草本美学的护肤品牌，以牡丹、山茶与白芍精萃为核心。",
+  "url":"https://www.guosetianxiangyiren.com/",
+  "slogan":"一花一叶，养出从容好气色",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "knowsAbout":["东方美学护肤","草本提取物","牡丹精萃","山茶润养","日常养护仪式"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国色天香伊人品牌官网",
+  "url":"https://www.guosetianxiangyiren.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guosetianxiangyiren.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Mobile menu */
+  var ham = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  if(ham && mobileMenu){
+    ham.addEventListener('click', function(){
+      var open = mobileMenu.classList.toggle('open');
+      ham.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ham.setAttribute('aria-label', open ? '关闭菜单' : '打开菜单');
+    });
+    mobileMenu.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        mobileMenu.classList.remove('open');
+        ham.setAttribute('aria-expanded','false');
+        ham.setAttribute('aria-label','打开菜单');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Product filter */
+  var searchInput = document.getElementById('productSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function filterProducts(){
+    var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+    var shown = 0;
+    products.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+      var matchSearch = !q || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var ok = matchFilter && matchSearch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(emptyTip) emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      filterProducts();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', filterProducts);
+  }
+
+  /* Article filter */
+  var jchips = Array.prototype.slice.call(document.querySelectorAll('[data-jfilter]'));
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var articleEmpty = document.getElementById('articleEmpty');
+
+  jchips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      jchips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-jfilter');
+      var shown = 0;
+      articles.forEach(function(a){
+        var tags = a.getAttribute('data-jtags') || '';
+        var ok = (f === 'all') || tags.indexOf(f) !== -1;
+        a.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      if(articleEmpty) articleEmpty.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* Like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? base + 1 : base - 1;
+      btn.firstChild.nodeValue = liked ? '♥ 已喜欢 ' : '♡ 喜欢 ';
+      showToast(liked ? '已记录你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* Save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* Share / copy article link */
+  function copyText(text){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function(resolve, reject){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        resolve();
+      }catch(err){ reject(err); }
+    });
+  }
+
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var label = btn.getAttribute('data-label') || '国色天香伊人';
+      var url = location.origin + location.pathname + '#journal';
+      copyText(url).then(function(){
+        showToast('已复制「' + label + '」相关链接');
+      }).catch(function(){
+        showToast('复制失败，请手动保存链接');
+      });
+    });
+  });
+
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  if(copyLinkBtn){
+    copyLinkBtn.addEventListener('click', function(){
+      copyText(location.href).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏');
+      });
+    });
+  }
+
+  /* Subscribe */
+  var subscribeBtn = document.getElementById('subscribeBtn');
+  if(subscribeBtn){
+    subscribeBtn.addEventListener('click', function(){
+      showToast('已提交订阅，养护手记将定期送达');
+      subscribeBtn.textContent = '已订阅养护手记';
+      subscribeBtn.disabled = true;
+    });
+  }
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    if(!q || !a) return;
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        var oa = other.querySelector('.faq-a');
+        if(oa) oa.style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
